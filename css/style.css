@@ -1,0 +1,11 @@
+body {
+    margin: 0;
+    background-color: #222222;
+}
+
+#gameCanvas {
+    display: block;
+    margin: 20px auto;
+    background-color: #000000;
+    border: 5px solid #ffffff;
+}
