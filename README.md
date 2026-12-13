@@ -2,7 +2,8 @@
 
 3. projekt - jednostavna verzija igre Breakout napravljena u HTML5 Canvasu i JavaScriptu, bez biblioteka.
 
-Repozitorij: https://github.com/purlic2801-stack/breakout-lab3
+Github: https://github.com/purlic2801-stack/breakout-lab3
+Render: https://breakout-lab2.onrender.com
 
 ## I. dio - igra
 
